@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Narnia: El león, la bruja y el armario - Visual Films</title>
+  <!-- Materialize -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+
+  <style>
+    .movie-header {
+      background-color: #1b5e20; /* verde consistente */
+      padding: 20px;
+      color: white;
+      text-align: center;
+    }
+    .movie-poster {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    .movie-info {
+      margin-top: 20px;
+    }
+    .info-title {
+      font-weight: bold;
+      color: #2e7d32;
+    }
+    iframe {
+      width: 100%;
+      height: 480px;
+      border: none;
+      border-radius: 8px;
+    }
+    .rating i {
+      color: gold;
+    }
+    .menu-genres {
+      background-color: #2e7d32;
+      padding: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .menu-links a {
+      margin: 0 12px;
+      color: white;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .menu-links a:hover {
+      color: #c8e6c9;
+    }
+    .menu-search input {
+      color: white;
+      background: rgba(255,255,255,0.1);
+      padding: 0 8px;
+      border-radius: 4px;
+    }
+    .menu-search input::placeholder {
+      color: #e0e0e0;
+    }
+  </style>
+</head>
+<body class="green lighten-2">
+
+  <!-- Encabezado Visual Films -->
+  <div class="container center-align">
+    <h3 class="black-text"><i class="material-icons">movie</i> Visual Films</h3>
+  </div>
+
+  <!-- Menú de géneros con buscador -->
+  <div class="menu-genres">
+    <div class="menu-links">
+      <a href="#accion">Acción</a> /
+      <a href="#animacion">Animación</a> /
+      <a href="#aventura">Aventura</a> /
+      <a href="#cienciaficcion">Ciencia Ficción</a> /
+      <a href="#comedia">Comedia</a> /
+      <a href="#drama">Drama</a> /
+      <a href="#fantasia">Fantasía</a> /
+      <a href="#misterio">Misterio</a> /
+      <a href="#romance">Romance</a> /
+      <a href="#suspenso">Suspenso</a> /
+      <a href="#terror">Terror</a>
+    </div>
+    <div class="menu-search">
+      <form action="buscar.php" method="GET" style="display:flex; align-items:center;">
+        <input id="search" type="text" name="q" placeholder="Buscar...">
+        <button class="btn green darken-2 waves-effect waves-light" type="submit">
+          <i class="material-icons">search</i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Título de la película -->
+  <div class="movie-header">
+    <h4>Las Crónicas de Narnia: El león, la bruja y el armario</h4>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="container movie-info">
+    <div class="row">
+      <!-- Poster -->
+      <div class="col s12 m4">
+        <img src="https://i.pinimg.com/736x/08/58/ff/0858ff21adbfcd7832e60a14b297d84a.jpg" alt="Narnia El león, la bruja y el armario" class="movie-poster z-depth-3">
+      </div>
+      <!-- Sinopsis y datos -->
+      <div class="col s12 m8">
+        <h5 class="info-title">Sinopsis</h5>
+        <p>
+          La primera película de Las Crónicas de Narnia narra las aventuras de cuatro hermanos británicos evacuados al campo durante la Segunda Guerra Mundial. Al descubrir un armario que los transporta al mundo de fantasía de Narnia, se alían con el león Aslan y luchan contra las fuerzas de la Bruja Blanca.
+        </p>
+
+        <h5 class="info-title">Detalles</h5>
+        <ul>
+          <li><b>Director:</b> Andrew Adamson</li>
+          <li><b>Año:</b> 2005</li>
+          <li><b>Duración:</b> 143 min</li>
+          <li><b>Género:</b> Fantasía, Aventura</li>
+        </ul>
+
+        <!-- Calificación -->
+        <h5 class="info-title">Calificación</h5>
+        <div class="rating">
+          <i class="material-icons">star</i>
+          <i class="material-icons">star</i>
+          <i class="material-icons">star</i>
+          <i class="material-icons">star_half</i>
+          <i class="material-icons">star_border</i>
+          <span>3.5 / 5</span>
+        </div>
+      </div>
+    </div>
+
+      <!-- Reproductor tráiler -->
+    <div class="row">
+      <div class="col s12">
+        <h5 class="info-title">Ver tráiler</h5>
+        <iframe src="https://www.dailymotion.com/embed/video/x53vq2n" allowfullscreen></iframe>
+      </div>
+    </div>
+
+<!-- Reproductor película completa -->
+    <div class="row">
+      <div class="col s12">
+        <h5 class="info-title">Ver película completa</h5>
+        <iframe src="https://www.dailymotion.com/embed//video/x9o4dek" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <!-- Comentarios -->
+    <div class="row">
+      <div class="col s12">
+        <h5 class="info-title">Comentarios</h5>
+        <div class="card">
+          <div class="card-content">
+            <span class="card-title">Deja tu comentario</span>
+            <form>
+              <div class="input-field">
+                <input id="nombre" type="text" class="validate">
+                <label for="nombre">Nombre</label>
+              </div>
+              <div class="input-field">
+                <textarea id="comentario" class="materialize-textarea"></textarea>
+                <label for="comentario">Comentario</label>
+              </div>
+              <button class="btn green darken-2 waves-effect waves-light" type="submit">
+                Enviar <i class="material-icons right">send</i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+</body>
+</html>
+

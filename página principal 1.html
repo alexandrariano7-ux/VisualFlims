@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visual Films</title>
+  <!-- Materialize -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+
+  <style>
+    .movie-title {
+      color: black;
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-weight: 500;
+    }
+    .menu-genres {
+      background-color: #2e7d32; /* verde oscuro */
+      padding: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .menu-links a {
+      margin: 0 12px;
+      color: white;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .menu-links a:hover {
+      color: #c8e6c9;
+    }
+    .menu-search input {
+      color: white;
+    }
+    .menu-search input::placeholder {
+      color: #e0e0e0;
+    }
+    .menu-search .btn {
+      height: 32px;
+      line-height: 32px;
+      padding: 0 10px;
+    }
+  </style>
+</head>
+<body class="green lighten-2">
+
+  <!-- Encabezado -->
+  <div class="container center-align">
+    <h3 class="black-text"><i class="material-icons">movie</i> Visual Films</h3>
+  </div>
+
+  <!-- Menú de géneros con buscador -->
+  <div class="menu-genres">
+    <div class="menu-links">
+      <a href="#accion">Acción</a> /
+      <a href="#animacion">Animación</a> /
+      <a href="#aventura">Aventura</a> /
+      <a href="#cienciaficcion">Ciencia Ficción</a> /
+      <a href="#comedia">Comedia</a> /
+      <a href="#drama">Drama</a> /
+      <a href="#fantasia">Fantasía</a> /
+      <a href="#misterio">Misterio</a> /
+      <a href="#romance">Romance</a> /
+      <a href="#suspenso">Suspenso</a> /
+      <a href="#terror">Terror</a>
+    </div>
+    <div class="menu-search">
+      <form action="buscar.php" method="GET" class="right-align" style="display:flex; align-items:center;">
+        <input id="search" type="text" name="q" placeholder="Buscar...">
+        <button class="btn green darken-2 waves-effect waves-light" type="submit">
+          <i class="material-icons">search</i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Sección de películas -->
+  <div class="container">
+    <h5 class="center-align white-text">Últimas películas agregadas</h5>
+    <div class="row">
+      <!-- Narnia -->
+      <div class="col s12 m3">
+        <div class="card hoverable z-depth-3">
+          <div class="card-image">
+            <img src="https://i.pinimg.com/1200x/08/58/ff/0858ff21adbfcd7832e60a14b297d84a.jpg" alt="Narnia">
+          </div>
+          <div class="card-content center-align">
+            <p class="movie-title">Narnia</p>
+          </div>
+          <div class="card-action center-align">
+            <a href="#!" class="green-text">Ver más</a>
+          </div>
+        </div>
+      </div>
+      <!-- Alicia -->
+      <div class="col s12 m3">
+        <div class="card hoverable z-depth-3">
+          <div class="card-image">
+            <img src="https://i.pinimg.com/736x/b1/2e/f9/b12ef91cd6fd45076be7b251a6d36c6d.jpg" alt="Alicia en el País de las Maravillas">
+          </div>
+          <div class="card-content center-align">
+            <p class="movie-title">Alicia en el País de las Maravillas</p>
+          </div>
+          <div class="card-action center-align">
+            <a href="#!" class="green-text">Ver más</a>
+          </div>
+        </div>
+      </div>
+      <!-- Titanic -->
+      <div class="col s12 m3">
+        <div class="card hoverable z-depth-3">
+          <div class="card-image">
+            <img src="https://i.pinimg.com/1200x/d1/0e/a7/d10ea7a49ea2bc59842ca422f4caf749.jpg" alt="Titanic">
+          </div>
+          <div class="card-content center-align">
+            <p class="movie-title">Titanic</p>
+          </div>
+          <div class="card-action center-align">
+            <a href="#!" class="green-text">Ver más</a>
+          </div>
+        </div>
+      </div>
+      <!-- Harry Potter -->
+      <div class="col s12 m3">
+        <div class="card hoverable z-depth-3">
+          <div class="card-image">
+            <img src="https://i.pinimg.com/736x/ec/0b/81/ec0b810abdcebec7c68be2d31b55f9de.jpg" alt="Harry Potter">
+          </div>
+          <div class="card-content center-align">
+            <p class="movie-title">Harry Potter</p>
+          </div>
+          <div class="card-action center-align">
+            <a href="#!" class="green-text">Ver más</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Segunda fila de películas -->
+    <div class="row">
+      <!-- IT -->
+      <div class="col s12 m3">
+        <div class="card hoverable z-depth-3">
+          <div class="card-image">
+            <img src="https://i.pinimg.com/736x/a4/8e/56/a48e561479de43861065459d79b22c8c.jpg" alt="It">
+          </div>
+          <div class="card-content center-align">
+            <p class="movie-title">It</p>
+          </div>
+          <div class="card-action center-align">
+            <a href="#!" class="green-text">Ver más</a>
+          </div>
+        </div>
+      </div>
+      <!-- La Bella y la Bestia -->
+      <div class="col s12 m3">
+        <div class="card hoverable z-depth-3">
+          <div class="card-image">
+            <img src="https://i.pinimg.com/736x/de/8e/38/de8e385538199b48a5c8fc3d5853f43f.jpg" alt="La Bella y la Bestia">
+          </div>
+          <div class="card-content center-align">
+            <p class="movie-title">La Bella y la Bestia</p>
+          </div>
+          <div class="card-action center-align">
+            <a href="#!" class="green-text">Ver más</a>
+          </div>
+        </div>
+      </div>
+      <!-- Divergente -->
+      <div class="col s12 m3">
+        <div class="card hoverable z-depth-3">
+          <div class="card-image">
+            <img src="https://i.pinimg.com/1200x/a0/88/8c/a0888c5c3f87d74865e19a3391b62332.jpg" alt="Divergente">
+          </div>
+          <div class="card-content center-align">
+            <p class="movie-title">Divergente</p>
+          </div>
+          <div class="card-action center-align">
+            <a href="#!" class="green-text">Ver más</a>
+          </div>
+        </div>
+      </div>
+      <!-- Interestellar -->
+      <div class="col s12 m3">
+        <div class="card hoverable z-depth-3">
+          <div class="card-image">
+            <img src="https://i.pinimg.com/736x/14/99/ea/1499ead34510bd46fc9ee7535cb01727.jpg" alt="Interestellar">
+          </div>
+          <div class="card-content center-align">
+            <p class="movie-title">Interestellar</p>
+          </div>
+          <div class="card-action center-align">
+            <a href="#!" class="green-text">Ver más</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
